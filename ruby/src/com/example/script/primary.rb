@@ -4,7 +4,7 @@ ToolB.new.methodB($logger)
 $logger.info("RUBY_PRIMARY_STARTED", "Ruby primary script started")
 
 # 使用 Compose API 创建脚本界面，并验证 Ruby 的回调桥接。
-$composeView.create do |slot|
+$composeView.setActivityUi do |slot|
   state = slot.remember { slot.mutableStateOf(0) }
   slot.Column do |column|
     column.setHorizontalAlignment { |alignments| alignments.getCenterHorizontally }
